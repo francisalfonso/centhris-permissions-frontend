@@ -1,5 +1,19 @@
-# Vue 3 + TypeScript + Vite
+Technical Exam Frontend Developer
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Permission-Based UI Rendering 
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+Scenario: 
+CentHRIS uses role-based access. 
+Example permission API response: 
+{ "permissions": ["employee.view", "employee.update","payroll.view"] } 
+
+Requirement: 
+Create a Composable named usePermission() that exposes: 
+• can(permissionName: string): boolean 
+• canAny(list: string[]): boolean 
+• canAll(list: string[]): boolean 
+
+Expected Output: 
+• Reusable logic 
+• Clean design 
+• Should work globally in any component
